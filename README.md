@@ -188,7 +188,7 @@ Python 3.13, Google Colab, Git and GitHub, Mermaid (for flowcharts).
 
 ## Team
 
-[Team Name (DMS)] : [Name 1 {Md Dilsad(D))}], [Name 2 {Mrinmoy Das(M)}], [Name 3 (S)]
+[Team Name (DMS)] : [Name 1 {Md Dilsad(D)}], [Name 2 {Mrinmoy Das(M)}], [Name 3 (S)]
 
 ## AI use
 
