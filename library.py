@@ -1,5 +1,4 @@
 # Library Book Management System
-# Python Lab (CS 393)
 # Data is kept in a dictionary and a list while the program runs.
 #
 # How to read this file:
@@ -455,7 +454,7 @@ def show_issued():
 # ===============================================================
 # A triple-quoted string can span many lines. We print it every time.
 MENU = """
-===== LIBRARY MENU =====
+===== LIBRARY BOOK MANAGEMENT SYSTEM =====
 1. Add book
 2. Display all books
 3. Search book (ID / title / author)
@@ -494,7 +493,7 @@ def main():                                      # the program starts here (call
         elif choice == "9":                      # user chose 9
             show_issued()                        # show issued books
         elif choice == "0":                      # user chose 0
-            print("Thank you. Goodbye!")         # farewell message
+            print("Exiting Library Book Management System. Goodbye!")         # farewell message
             break                                # leave the while loop, program ends
         else:                                    # anything else is not in the menu
             print("Invalid choice, please enter a number from the menu.")   # ask again
