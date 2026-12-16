@@ -1,6 +1,8 @@
 # Library Book Management System
 
-A console, menu-driven Python program that manages books in a small library: add books, search them, issue them to students, take them back and see reports. Made for the **Python Lab (CS 393)** project at Dr. B. C. Roy Engineering College, Durgapur.
+A console, menu-driven Python program that manages books in a small library: add books, search them, issue them to students, take them back and see reports. 
+
+Built for CS393 – Python Programming (Project 2).
 
 ## Features
 
@@ -48,6 +50,24 @@ flowcharts/       flowchart images of the program logic
 | B101 | Python Basics   | Ravi   | 3      |
 | B102 | Data Structures | Meera  | 2      |
 | B103 | Algorithms      | Ravi   | 1      |
+
+## Menu
+
+```
+===== LIBRARY BOOK MANAGEMENT SYSTEM =====
+1. Add book
+2. Display all books
+3. Search book (ID / title / author)
+4. Issue book
+5. Return book
+6. Unavailable books
+7. Search books by author
+8. Total books and available copies
+9. Currently issued books
+0. Exit
+(Tip: type 'cancel' at any prompt to go back to this menu)
+```
+
 
 ## Sample outputs
 
@@ -186,10 +206,6 @@ Variables, `input()` and `print()`, `if / elif / else`, `while` and `for` loops,
 
 Python 3.13, Google Colab, Git and GitHub, Mermaid (for flowcharts).
 
-## Team
-
-[Team Name (DMS)] : [Name 1 {Md Dilsad(D)}], [Name 2 {Mrinmoy Das(M)}], [Name 3 (S)]
-
 ## AI use
 
 AI service used: Claude (by Anthropic).
@@ -202,3 +218,14 @@ How AI was used:
 - we are using the comments and explanations to understand each part of the code.
 
 All the test results in this README are from the program that we ran it ourselves.
+
+## Author's
+
+> Name : Md Dilsad ,
+       Mrinmoy Das ,
+       S |
+> Department : CSE |
+> Semester : 3rd |
+> Course: CS393 – Python Programming |
+> 
+> Project: No.02 - LIBRARY BOOK MANAGEMENT SYSTEM
