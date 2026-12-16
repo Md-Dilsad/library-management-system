@@ -133,7 +133,7 @@ B102     Data Structures  Asha Das  CSE1
 B103     Algorithms       Asha Das  CSE1
 Type one or more book IDs to return, e.g.  B101 B102, then press Enter (type 'cancel' to go back to the menu)
 Book ID(s) to return: b101
-  B101: returned. Available copies: 3
+B101: returned. Available copies: 3
 Books currently issued to this student:
 Book ID  Title            Student   Roll
 ------------------------------------------
