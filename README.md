@@ -1,8 +1,8 @@
 # Library Book Management System
 
-A console, menu-driven Python program that manages books in a small library: add books, search them, issue them to students, take them back and see reports. 
+A console, menu-driven Python program that manages books in a small library: add books, search them, issue them to students, take them back and see reports.
 
-Built for CS393 – Python Programming (Project 2).
+Built for the Python Lab (CS 393) project (Project 2) at Dr. B. C. Roy Engineering College, Durgapur.
 
 ## Features
 
@@ -68,10 +68,9 @@ flowcharts/       flowchart images of the program logic
 (Tip: type 'cancel' at any prompt to go back to this menu)
 ```
 
-
 ## Sample outputs
 
-(Menu text is removed from the samples to keep them short.)
+(The menu text is removed from the samples to keep them short.)
 
 ### 1. Display all books (option 2)
 
@@ -153,7 +152,7 @@ B102     Data Structures  Asha Das  CSE1
 B103     Algorithms       Asha Das  CSE1
 Type one or more book IDs to return, e.g.  B101 B102, then press Enter (type 'cancel' to go back to the menu)
 Book ID(s) to return: b101
-B101: returned. Available copies: 3
+  B101: returned. Available copies: 3
 Books currently issued to this student:
 Book ID  Title            Student   Roll
 ------------------------------------------
@@ -212,20 +211,20 @@ AI service used: Claude (by Anthropic).
 
 How AI was used:
 - To understand the project requirements and to plan the program structure (data kept in a dictionary and a list, and one function for each menu option).
-- Claude wrote the Python code and the comments in it, using the concepts from the course notes. we ran the program in Google Colab and tested it.
+- Claude wrote the Python code and the comments in it, using the concepts from the course notes. We ran the program in Google Colab and tested it.
 - After testing, we reported problems and asked for changes (for example: search again after a wrong or correct search, issuing and returning many books at once, the 'cancel' option, capital letters for titles and names, and showing available copies after each action), and the code was updated.
-- To prepare the test cases and to draft this report. we filled the actual outputs in the testing table from our own runs in Google Colab.
-- we are using the comments and explanations to understand each part of the code.
+- To prepare the test cases and to draft the project report. We filled the actual outputs in the test table from our own runs in Google Colab.
+- We are using the comments and explanations to understand each part of the code.
 
-All the test results in this README are from the program that we ran it ourselves.
+All the test results in this README are from the program that we ran ourselves.
 
-## Author's
+## Authors
 
-> Name : Md Dilsad ,
-       Mrinmoy Das ,
-       S |
-> Department : CSE |
-> Semester : 3rd |
-> Course: CS393 – Python Programming |
-> 
-> Project: No.02 - LIBRARY BOOK MANAGEMENT SYSTEM
+| Name             | Department | Semester |
+|------------------|------------|----------|
+| Md Dilsad        | CSE        | 3rd      |
+| Mrinmoy Das      | CSE        | 3rd      |
+| [Full name of S] | CSE        | 3rd      |
+
+Course: CS393 – Python Lab
+Project 2: Library Book Management System
