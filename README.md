@@ -224,7 +224,6 @@ All the test results in this README are from the program that we ran ourselves.
 |------------------|------------|----------|
 | Md Dilsad        | CSE        | 3rd      |
 | Mrinmoy Das      | CSE        | 3rd      |
-| [Full name of S] | CSE        | 3rd      |
 
 Course: CS393 – Python Lab
 Project 2: Library Book Management System
